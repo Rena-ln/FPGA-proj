@@ -1,4 +1,4 @@
-module ethernet_tx (
+module ethernet_translation (
     input phy_clk,    // Такт PHY
     input start_but,
     
@@ -171,4 +171,5 @@ endfunction
 
 
 endmodule
+
 
