@@ -1,11 +1,11 @@
 module ethernet_tx (
-    input wire phy_clk,    // Такт PHY
-    input wire start_but,
+    input phy_clk,    // Такт PHY
+    input start_but,
     
     // GMII интерфейс PHY
-    output reg [7:0] mii_data,    // 8 бит данных
-    output reg mii_tx_enable,     // Разрешение передачи
-    input wire mii_crs            // Сеть свободна, 
+    output [7:0] mii_data,    // 8 бит данных
+    output mii_tx_enable,     // Разрешение передачи
+    input mii_crs            // Сеть свободна, 
 );
 
 
@@ -169,14 +169,6 @@ endfunction
 
   // core instantiation
 
-  // ibert_7series_gtp_0 u_ibert_core
-  //   (
-  //     .phy_clk(phy_clk),
-  //     .start_but(start_but),
-  //     .mii_data(mii_data),
-  //     .mii_tx_enable(mii_tx_enable),
-  //     .mii_crs(mii_crs)
-  //   );
-
 
 endmodule
+
