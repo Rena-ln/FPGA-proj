@@ -1,6 +1,6 @@
 from scapy.all import Ether, IP, UDP, sendp
 
-iface = "eth0"  # интерфейс (ifconfig или ip link show)
+iface = "enx00e04c680093"  # интерфейс (ifconfig или ip link show)
 dst_mac = "ff:ff:ff:ff:ff:ff"  # broadcast
 src_ip = "192.168.1.100"  
 dst_ip = "192.168.1.101" 
