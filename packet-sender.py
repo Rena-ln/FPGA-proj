@@ -10,11 +10,11 @@ data = b"Hello world!"
 
 packet = Ether(dst=dst_mac) / IP(src=src_ip, dst=dst_ip) / UDP(dport=dst_port) / data
 
-print("=== HEXDUMP пакета ===")
+print("=== HEXDUMP ===")
 hexdump(packet)
-print("\n=== Raw bytes (побайтово) ===")
+print("\n=== Raw bytes ===")
 print(' '.join(f'{b:02x}' for b in bytes(packet)))  
-print(f"\nРазмер: {len(packet)} байт")
+print(f"\nLength: {len(packet)}")
 print("======================")
 
 while True:
