@@ -13,6 +13,7 @@ reference_packet = Ether(dst=dst_mac) / IP(src=src_ip, dst=dst_ip) / UDP(dport=d
 
 
 def process_packet(pkt):
+    
     # save all packets in full_dump.txt
     with open("full_dump.txt", 'a') as f:
         f.write("\n")
@@ -21,6 +22,7 @@ def process_packet(pkt):
             f.write(dump[i]+" ")
             if i%8==0:
                 f.write("\n")
+
     # save packets which similar the original one in matched_dump.txt  
     with open(matched_dump.txt) as f:
 

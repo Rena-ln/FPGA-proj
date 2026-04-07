@@ -1,5 +1,5 @@
 from scapy.all import *
-from time import *
+import time
 
 iface = "enx00e04c680093"      # interface
 dst_mac = "ff:ff:ff:ff:ff:ff"  # broadcast mac
@@ -17,6 +17,7 @@ print(' '.join(f'{b:02x}' for b in bytes(packet)))
 print(f"\nLength: {len(packet)}")
 print("======================")
 
+# for i in range (20):
 while True:
     sendp(packet, iface=iface, verbose=1)
     time.sleep(1)
