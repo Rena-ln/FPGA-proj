@@ -20,7 +20,6 @@ print(reference_packet.summary())
 print(bytes(reference_packet[UDP].payload))
 
 def process_packet(pkt):
-    
     # save all packets in full_dump.txt
     print(pkt.summary())
     print(bytes(pkt[UDP].payload))
@@ -32,7 +31,6 @@ def process_packet(pkt):
             f.write(dump[i-1]+" ")
             if i%8==0:
                 f.write("\n")
-
     # save packets which similar the original one in matched_dump.txt  
     with open("matched_dump.txt", 'a') as f:
 
