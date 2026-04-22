@@ -1,1 +1,4 @@
 fixed_Old_version/
+tests/new/ax7201-ethernet-loop-forward/ax7201-ethernet-loopback/
+tests/new/ax7201-ethernet-loopback-clk-probe/ax7201-ethernet-loopback
+tests/new/ax7201-ethernet-loopback-extra-crc/ax7201-ethernet-loopback
