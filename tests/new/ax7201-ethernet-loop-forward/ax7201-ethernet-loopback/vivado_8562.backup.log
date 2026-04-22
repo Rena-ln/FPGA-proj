@@ -1,0 +1,1294 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Apr  4 14:58:01 2026
+# Process ID         : 8562
+# Current directory  : /home/user/projects/ax7201/ax7201-ethernet-loopback
+# Command line       : vivado ax7201-ethernet-loopback.xpr
+# Log file           : /home/user/projects/ax7201/ax7201-ethernet-loopback/vivado.log
+# Journal file       : /home/user/projects/ax7201/ax7201-ethernet-loopback/vivado.jou
+# Running On         : hp-250-g8-notebook
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 22.04.5 LTS
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+# CPU Frequency      : 2121.415 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16497 MB
+# Swap memory        : 0 MB
+# Total Virtual      : 16497 MB
+# Available Virtual  : 12812 MB
+#-----------------------------------------------------------
+start_gui
+open_project ax7201-ethernet-loopback.xpr
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory '/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2024.2/data/ip'.
+update_compile_order -fileset sources_1
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4331] Invalid usage of property - Setting value property on PARAM_VALUE.ALL_PROBE_SAME_MU is not allowed in procedure update_gui_for_PARAM_VALUE.C_ADV_TRIGGER
+create_ip -name ila -vendor xilinx.com -library ip -version 6.2 -module_name ila_0
+set_property -dict [list \
+  CONFIG.C_ADV_TRIGGER {true} \
+  CONFIG.C_DATA_DEPTH {8192} \
+  CONFIG.C_EN_STRG_QUAL {1} \
+  CONFIG.C_NUM_OF_PROBES {12} \
+  CONFIG.C_PROBE11_WIDTH {8} \
+  CONFIG.C_PROBE6_WIDTH {8} \
+] [get_ips ila_0]
+generate_target {instantiation_template} [get_files /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'ila_0'...
+generate_target all [get_files  /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci]
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'ila_0'...
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file '/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.gen/sources_1/ip/ila_0/ila_0_ooc.xdc'
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'ila_0'...
+INFO: [IP_Flow 19-1686] Generating 'Implementation' target for IP 'ila_0'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'ila_0'...
+catch { config_ip_cache -export [get_ips -all ila_0] }
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ila_0
+export_ip_user_files -of_objects [get_files /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci] -no_script -sync -force -quiet
+create_ip_run [get_files -of_objects [get_fileset sources_1] /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci]
+launch_runs ila_0_synth_1 -jobs 4
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: ila_0
+[Sat Apr  4 15:18:15 2026] Launched ila_0_synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/ila_0_synth_1/runme.log
+export_simulation -lib_map_path [list {modelsim=/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.cache/compile_simlib/modelsim} {questa=/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.cache/compile_simlib/questa} {xcelium=/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.cache/compile_simlib/xcelium} {vcs=/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.cache/compile_simlib/vcs} {riviera=/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.cache/compile_simlib/riviera}] -of_objects [get_files /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci] -directory /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.ip_user_files/sim_scripts -ip_user_files_dir /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.ip_user_files -ipstatic_source_dir /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.ip_user_files/ipstatic -use_ip_compiled_libs -force -quiet
+WARNING: [IP_Flow 19-4067] Ignoring invalid widget type specified checkbox.Providing a default widget
+WARNING: [IP_Flow 19-4331] Invalid usage of property - Setting value property on PARAM_VALUE.ALL_PROBE_SAME_MU is not allowed in procedure update_gui_for_PARAM_VALUE.C_ADV_TRIGGER
+synth_design -top top -part xc7a200tfbg484-2 -lint 
+Command: synth_design -top top -part xc7a200tfbg484-2 -lint
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 12655
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:06 ; elapsed = 00:00:04 . Memory (MB): peak = 8978.793 ; gain = 336.840 ; free physical = 3602 ; free virtual = 10217
+---------------------------------------------------------------------------------
+Clean up Linter database...
+INFO: [Synth 8-11241] undeclared symbol 'sysclk', assumed default net type 'wire' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:140]
+INFO: [Synth 8-6157] synthesizing module 'top' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS' [/opt/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:75840]
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS' (1#1) [/opt/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:75840]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:139]
+INFO: [Synth 8-6157] synthesizing module 'ila_0' [/home/user/projects/ax7201/ax7201-ethernet-loopback/.Xil/Vivado-8562-hp-250-g8-notebook/realtime/ila_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'ila_0' (2#1) [/home/user/projects/ax7201/ax7201-ethernet-loopback/.Xil/Vivado-8562-hp-250-g8-notebook/realtime/ila_0_stub.v:6]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:155]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:171]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:187]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'inst_eth1_ila'. This will prevent further optimization [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:139]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'inst_eth4_ila'. This will prevent further optimization [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:187]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'inst_eth3_ila'. This will prevent further optimization [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:171]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'inst_eth2_ila'. This will prevent further optimization [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:155]
+WARNING: [Synth 8-3848] Net led_r1 in module/entity top does not have driver. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:88]
+WARNING: [Synth 8-3848] Net led_r2 in module/entity top does not have driver. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:89]
+WARNING: [Synth 8-3848] Net led_r3 in module/entity top does not have driver. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:90]
+WARNING: [Synth 8-3848] Net led_r4 in module/entity top does not have driver. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:91]
+WARNING: [Synth 8-3848] Net sysclk in module/entity top does not have driver. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:140]
+INFO: [Synth 8-6155] done synthesizing module 'top' (3#1) [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:22]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:07 ; elapsed = 00:00:05 . Memory (MB): peak = 9053.730 ; gain = 411.777 ; free physical = 3501 ; free virtual = 10116
+---------------------------------------------------------------------------------
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Sat Apr  4 15:23:27 2026
+| Host         : hp-250-g8-notebook running 64-bit Ubuntu 22.04.5 LTS
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+RTL Linter Report
+
+Table of Contents
+-----------------
+1. Summary
+
+1. Summary
+----------
+
++-----------+----------+--------------+----------+
+| Rule ID   | Severity | # Violations | # Waived |
++-----------+----------+--------------+----------+
+| ASSIGN-5  | WARNING  | 5            | 0        |
+| ASSIGN-6  | WARNING  | 5            | 0        |
+| ASSIGN-9  | WARNING  | 4            | 0        |
+| ASSIGN-10 | WARNING  | 1            | 0        |
++-----------+----------+--------------+----------+
+
+
+WARNING: [Synth 37-124] [ASSIGN-5]Some bits in 'led_r1' are not set. First unset bit index is 0. 
+RTL Name 'led_r1', Hierarchy 'top', File 'top.sv', Line 88.
+WARNING: [Synth 37-124] [ASSIGN-5]Some bits in 'led_r2' are not set. First unset bit index is 0. 
+RTL Name 'led_r2', Hierarchy 'top', File 'top.sv', Line 89.
+WARNING: [Synth 37-124] [ASSIGN-5]Some bits in 'led_r3' are not set. First unset bit index is 0. 
+RTL Name 'led_r3', Hierarchy 'top', File 'top.sv', Line 90.
+WARNING: [Synth 37-124] [ASSIGN-5]Some bits in 'led_r4' are not set. First unset bit index is 0. 
+RTL Name 'led_r4', Hierarchy 'top', File 'top.sv', Line 91.
+WARNING: [Synth 37-95] [ASSIGN-5]Found scalar variable(s) 'sysclk' declared and are not set.
+RTL Name 'sysclk', Hierarchy 'top', File '/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv', Line 140.
+WARNING: [Synth 37-123] [ASSIGN-6]Some bits in 'led_r1' are not read. First unread bit index is 0. 
+RTL Name 'led_r1', Hierarchy 'top', File 'top.sv', Line 88.
+WARNING: [Synth 37-123] [ASSIGN-6]Some bits in 'led_r2' are not read. First unread bit index is 0. 
+RTL Name 'led_r2', Hierarchy 'top', File 'top.sv', Line 89.
+WARNING: [Synth 37-123] [ASSIGN-6]Some bits in 'led_r3' are not read. First unread bit index is 0. 
+RTL Name 'led_r3', Hierarchy 'top', File 'top.sv', Line 90.
+WARNING: [Synth 37-123] [ASSIGN-6]Some bits in 'led_r4' are not read. First unread bit index is 0. 
+RTL Name 'led_r4', Hierarchy 'top', File 'top.sv', Line 91.
+WARNING: [Synth 37-93] [ASSIGN-6]Signal 'sys_clk' was assigned but not read. 
+RTL Name 'sys_clk', Hierarchy 'top', File '/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv', Line 86.
+WARNING: [Synth 37-126] [ASSIGN-9]Some bits in IO 'e1_mdc_orig' are not set. First unset bit index is 0. 
+RTL Name 'e1_mdc_orig', Hierarchy 'top', File 'top.sv', Line 30.
+WARNING: [Synth 37-126] [ASSIGN-9]Some bits in IO 'e2_mdc_orig' are not set. First unset bit index is 0. 
+RTL Name 'e2_mdc_orig', Hierarchy 'top', File 'top.sv', Line 44.
+WARNING: [Synth 37-126] [ASSIGN-9]Some bits in IO 'e3_mdc_orig' are not set. First unset bit index is 0. 
+RTL Name 'e3_mdc_orig', Hierarchy 'top', File 'top.sv', Line 58.
+WARNING: [Synth 37-126] [ASSIGN-9]Some bits in IO 'e4_mdc_orig' are not set. First unset bit index is 0. 
+RTL Name 'e4_mdc_orig', Hierarchy 'top', File 'top.sv', Line 72.
+WARNING: [Synth 37-125] [ASSIGN-10]Some bits in IO 'rst_n' are not read. First unread bit index is 0. 
+RTL Name 'rst_n', Hierarchy 'top', File 'top.sv', Line 26.
+INFO: [Synth 37-85] Total of 15 linter message(s) generated.
+INFO: [Synth 37-45] Linter Run Finished!
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:07 ; elapsed = 00:00:05 . Memory (MB): peak = 9059.668 ; gain = 417.715 ; free physical = 3500 ; free virtual = 10115
+INFO: [Common 17-83] Releasing license: Synthesis
+18 Infos, 24 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:07 ; elapsed = 00:00:05 . Memory (MB): peak = 9060.668 ; gain = 418.715 ; free physical = 3492 ; free virtual = 10113
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2195.543; main = 1858.013; forked = 337.530
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 9976.387; main = 9060.672; forked = 915.715
+reset_run synth_1
+INFO: [Project 1-1160] Copying file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/top.dcp to /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/utils_1/imports/synth_1 and adding it to utils fileset
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Sat Apr  4 15:23:32 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+[Sat Apr  4 15:23:32 2026] Launched impl_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/utils_1/imports/synth_1/top.dcp with file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/top.dcp
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Sat Apr  4 15:27:53 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+[Sat Apr  4 15:27:53 2026] Launched impl_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/runme.log
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/utils_1/imports/synth_1/top.dcp with file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/top.dcp
+launch_runs synth_1 -jobs 4
+[Sat Apr  4 15:34:30 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a200tfbg484-2
+INFO: [Device 21-403] Loading part xc7a200tfbg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9510.742 ; gain = 0.000 ; free physical = 3947 ; free virtual = 10405
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+Finished Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 9544.281 ; gain = 0.000 ; free physical = 3851 ; free virtual = 10309
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:13 ; elapsed = 00:00:07 . Memory (MB): peak = 9934.344 ; gain = 423.602 ; free physical = 3465 ; free virtual = 9951
+show_objects -name _rxd [get_cells -hierarchical -filter { PRIMITIVE_TYPE =~ IO.*.* } ]
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_rxd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e1_txd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_rxd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e2_txd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_rxd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[3]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[4]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[5]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[6]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e3_txd[7]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e4_rxd[0]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e4_rxd[1]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e4_rxd[2]'; it is not accessible from the fabric routing.
+CRITICAL WARNING: [Chipscope 16-3] Cannot debug net 'e4_rxd[3]'; it is not accessible from the fabric routing.
+INFO: [Common 17-14] Message 'Chipscope 16-3' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+close_design
+export_ip_user_files -of_objects  [get_files /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci] -no_script -reset -force -quiet
+remove_files  -fileset ila_0 /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci
+INFO: [Project 1-386] Moving file '/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci' from fileset 'ila_0' to fileset 'sources_1'.
+remove_files  /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci
+WARNING: [Vivado 12-818] No files matched '/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci'
+file delete -force /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/ip/ila_0/ila_0.xci
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/utils_1/imports/synth_1/top.dcp with file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/top.dcp
+launch_runs synth_1 -jobs 4
+[Sat Apr  4 15:49:32 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+add_files -norecurse /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Apr  4 15:50:40 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+synth_design -top top -part xc7a200tfbg484-2 -lint 
+Command: synth_design -top top -part xc7a200tfbg484-2 -lint
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 10438.340 ; gain = 0.000 ; free physical = 2620 ; free virtual = 9166
+---------------------------------------------------------------------------------
+Clean up Linter database...
+INFO: [Synth 8-6157] synthesizing module 'top' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS' [/opt/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:75840]
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS' (1#1) [/opt/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:75840]
+INFO: [Synth 8-6157] synthesizing module 'dummy' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:1]
+ERROR: [Synth 8-2916] unconnected interface port 'out' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:140]
+ERROR: [Synth 8-6156] failed synthesizing module 'dummy' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:1]
+ERROR: [Synth 8-6156] failed synthesizing module 'top' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:22]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 10452.316 ; gain = 13.977 ; free physical = 2616 ; free virtual = 9162
+---------------------------------------------------------------------------------
+synthesize failed
+INFO: [Common 17-83] Releasing license: Synthesis
+7 Infos, 0 Warnings, 0 Critical Warnings and 3 Errors encountered.
+synth_design completed successfully
+ERROR: [Common 17-39] 'synth_design' failed due to earlier errors.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+update_compile_order -fileset sources_1
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+synth_design -top top -part xc7a200tfbg484-2 -lint 
+Command: synth_design -top top -part xc7a200tfbg484-2 -lint
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a200t'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 10656.195 ; gain = 11.852 ; free physical = 2720 ; free virtual = 9273
+---------------------------------------------------------------------------------
+Clean up Linter database...
+INFO: [Synth 8-6157] synthesizing module 'top' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:22]
+INFO: [Synth 8-6157] synthesizing module 'IBUFDS' [/opt/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:75840]
+INFO: [Synth 8-6155] done synthesizing module 'IBUFDS' (1#1) [/opt/Xilinx/Vivado/2024.2/scripts/rt/data/unisim_comp.v:75840]
+INFO: [Synth 8-6157] synthesizing module 'dummy' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:1]
+ERROR: [Synth 8-2916] unconnected interface port 'out' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:140]
+ERROR: [Synth 8-6156] failed synthesizing module 'dummy' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:1]
+ERROR: [Synth 8-6156] failed synthesizing module 'top' [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:22]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 10656.195 ; gain = 11.852 ; free physical = 2727 ; free virtual = 9281
+---------------------------------------------------------------------------------
+synthesize failed
+INFO: [Common 17-83] Releasing license: Synthesis
+7 Infos, 0 Warnings, 0 Critical Warnings and 3 Errors encountered.
+synth_design completed successfully
+ERROR: [Common 17-39] 'synth_design' failed due to earlier errors.
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/dummy.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/sources_1/new/top.sv:]
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Apr  4 15:54:16 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a200tfbg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10666.199 ; gain = 0.000 ; free physical = 3023 ; free virtual = 9557
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+Finished Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10666.199 ; gain = 0.000 ; free physical = 3014 ; free virtual = 9546
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+set_property mark_debug true [get_nets [list {inst_dummy/e4_rxd[1]} {inst_dummy/e2_rxd[5]} inst_dummy/e1_mdc inst_dummy/e1_rxc inst_dummy/e2_txen inst_dummy/e3_mdio inst_dummy/e3_txen {inst_dummy/e3_txd[6]} {inst_dummy/e3_txd[4]} {inst_dummy/e3_rxd[6]} {inst_dummy/e4_rxd[5]} {inst_dummy/e4_txd[0]} {inst_dummy/e3_txd[1]} {inst_dummy/e4_txd[1]} {inst_dummy/e2_txd[5]} {inst_dummy/e3_txd[2]} inst_dummy/e2_txc {inst_dummy/e2_txd[3]} inst_dummy/e4_mdio inst_dummy/e4_rxdv {inst_dummy/e1_rxd[2]} {inst_dummy/e2_txd[1]} {inst_dummy/e2_rxd[1]} {inst_dummy/e1_txd[6]} {inst_dummy/e1_txd[7]} {inst_dummy/e4_rxd[0]} {inst_dummy/e4_rxd[2]} inst_dummy/e2_gtxc {inst_dummy/e2_rxd[4]} {inst_dummy/e2_rxd[2]} inst_dummy/e3_txer inst_dummy/e1_rxer inst_dummy/e2_mdio inst_dummy/e1_reset inst_dummy/e1_txc {inst_dummy/e3_rxd[4]} {inst_dummy/e2_rxd[6]} {inst_dummy/e3_rxd[0]} {inst_dummy/e3_rxd[2]} {inst_dummy/e1_rxd[4]} {inst_dummy/e1_rxd[6]} {inst_dummy/e3_rxd[5]} {inst_dummy/e3_txd[0]} {inst_dummy/e4_rxd[4]} {inst_dummy/e4_rxd[7]} {inst_dummy/e1_txd[0]} {inst_dummy/e1_txd[1]} {inst_dummy/e4_txd[3]} {inst_dummy/e4_txd[5]} inst_dummy/e3_rxer inst_dummy/e4_txen {inst_dummy/e1_rxd[1]} {inst_dummy/e2_txd[2]} inst_dummy/e3_txc inst_dummy/e1_gtxc inst_dummy/e2_rxer inst_dummy/e3_reset {inst_dummy/e1_rxd[5]} {inst_dummy/e3_rxd[7]} {inst_dummy/e3_txd[5]} {inst_dummy/e4_txd[2]} {inst_dummy/e2_txd[6]} {inst_dummy/e3_txd[3]} {inst_dummy/e1_txd[3]} inst_dummy/e1_mdio inst_dummy/e4_gtxc inst_dummy/e4_mdc inst_dummy/e4_reset {inst_dummy/e1_rxd[0]} {inst_dummy/e2_rxd[7]} {inst_dummy/e1_txd[5]} {inst_dummy/e2_rxd[0]} {inst_dummy/e3_txd[7]} {inst_dummy/e4_txd[7]} {inst_dummy/e4_rxd[3]} inst_dummy/e2_txer {inst_dummy/e3_rxd[3]} inst_dummy/e2_rxc inst_dummy/e1_txen inst_dummy/e2_rxdv inst_dummy/e1_txer inst_dummy/e1_rxdv {inst_dummy/e2_rxd[3]} inst_dummy/e3_mdc {inst_dummy/e2_txd[7]} {inst_dummy/e3_rxd[1]} {inst_dummy/e1_txd[2]} {inst_dummy/e1_rxd[3]} {inst_dummy/e4_rxd[6]} inst_dummy/e2_reset {inst_dummy/e1_rxd[7]} {inst_dummy/e1_txd[4]} {inst_dummy/e4_txd[6]} {inst_dummy/e2_txd[4]} inst_dummy/e4_txer inst_dummy/e2_mdc {inst_dummy/e4_txd[4]} inst_dummy/e3_rxc inst_dummy/e3_rxdv inst_dummy/e4_rxc inst_dummy/e4_rxer inst_dummy/e4_txc {inst_dummy/e2_txd[0]} inst_dummy/e3_gtxc]]
+set_property target_constrs_file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc [current_fileset -constrset]
+save_constraints -force
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "LOCAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK" || TYPE == "LOCAL_CLOCK" || TYPE == "REGIONAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK" || TYPE == "LOCAL_CLOCK" || TYPE == "REGIONAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+close_design
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/utils_1/imports/synth_1/top.dcp with file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/top.dcp
+launch_runs synth_1 -jobs 4
+[Sat Apr  4 15:58:26 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a200tfbg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10678.074 ; gain = 0.000 ; free physical = 2928 ; free virtual = 9485
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+Finished Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 10687.078 ; gain = 0.000 ; free physical = 2927 ; free virtual = 9484
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK" || TYPE == "LOCAL_CLOCK" || TYPE == "REGIONAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+refresh_design
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sys_clk'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports sys_clk]'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+WARNING: [Vivado 12-1023] No nets matched for command 'get_nets -hierarchical -filter {TYPE == "GLOBAL_CLOCK" || TYPE == "LOCAL_CLOCK" || TYPE == "REGIONAL_CLOCK"}'.
+WARNING: [Coretcl 2-1122] No objects found.
+close_design
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+INFO: [Project 1-1161] Replacing file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/utils_1/imports/synth_1/top.dcp with file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/top.dcp
+launch_runs synth_1 -jobs 4
+[Sat Apr  4 16:03:33 2026] Launched synth_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a200tfbg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11033.105 ; gain = 0.000 ; free physical = 2862 ; free virtual = 9446
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sys_clk'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports sys_clk]'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11066.070 ; gain = 0.000 ; free physical = 2868 ; free virtual = 9454
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+create_debug_core u_ila_0 ila
+set_property C_DATA_DEPTH 4096 [get_debug_cores u_ila_0]
+set_property C_TRIGIN_EN false [get_debug_cores u_ila_0]
+set_property C_TRIGOUT_EN false [get_debug_cores u_ila_0]
+set_property C_ADV_TRIGGER false [get_debug_cores u_ila_0]
+set_property C_INPUT_PIPE_STAGES 0 [get_debug_cores u_ila_0]
+set_property C_EN_STRG_QUAL false [get_debug_cores u_ila_0]
+set_property ALL_PROBE_SAME_MU true [get_debug_cores u_ila_0]
+set_property ALL_PROBE_SAME_MU_CNT 1 [get_debug_cores u_ila_0]
+startgroup 
+set_property C_EN_STRG_QUAL true [get_debug_cores u_ila_0 ]
+set_property C_ADV_TRIGGER true [get_debug_cores u_ila_0 ]
+set_property ALL_PROBE_SAME_MU true [get_debug_cores u_ila_0 ]
+set_property ALL_PROBE_SAME_MU_CNT 4 [get_debug_cores u_ila_0 ]
+endgroup
+connect_debug_port u_ila_0/clk [get_nets [list sys_clk ]]
+set_property port_width 8 [get_debug_ports u_ila_0/probe0]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe0]
+connect_debug_port u_ila_0/probe0 [get_nets [list {inst_dummy/e1_txd[0]} {inst_dummy/e1_txd[1]} {inst_dummy/e1_txd[2]} {inst_dummy/e1_txd[3]} {inst_dummy/e1_txd[4]} {inst_dummy/e1_txd[5]} {inst_dummy/e1_txd[6]} {inst_dummy/e1_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe1]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe1]
+connect_debug_port u_ila_0/probe1 [get_nets [list {inst_dummy/e2_rxd[0]} {inst_dummy/e2_rxd[1]} {inst_dummy/e2_rxd[2]} {inst_dummy/e2_rxd[3]} {inst_dummy/e2_rxd[4]} {inst_dummy/e2_rxd[5]} {inst_dummy/e2_rxd[6]} {inst_dummy/e2_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe2]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe2]
+connect_debug_port u_ila_0/probe2 [get_nets [list {inst_dummy/e3_rxd[0]} {inst_dummy/e3_rxd[1]} {inst_dummy/e3_rxd[2]} {inst_dummy/e3_rxd[3]} {inst_dummy/e3_rxd[4]} {inst_dummy/e3_rxd[5]} {inst_dummy/e3_rxd[6]} {inst_dummy/e3_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe3]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe3]
+connect_debug_port u_ila_0/probe3 [get_nets [list {inst_dummy/e3_txd[0]} {inst_dummy/e3_txd[1]} {inst_dummy/e3_txd[2]} {inst_dummy/e3_txd[3]} {inst_dummy/e3_txd[4]} {inst_dummy/e3_txd[5]} {inst_dummy/e3_txd[6]} {inst_dummy/e3_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe4]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe4]
+connect_debug_port u_ila_0/probe4 [get_nets [list {inst_dummy/e4_txd[0]} {inst_dummy/e4_txd[1]} {inst_dummy/e4_txd[2]} {inst_dummy/e4_txd[3]} {inst_dummy/e4_txd[4]} {inst_dummy/e4_txd[5]} {inst_dummy/e4_txd[6]} {inst_dummy/e4_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe5]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe5]
+connect_debug_port u_ila_0/probe5 [get_nets [list {inst_dummy/e1_rxd[0]} {inst_dummy/e1_rxd[1]} {inst_dummy/e1_rxd[2]} {inst_dummy/e1_rxd[3]} {inst_dummy/e1_rxd[4]} {inst_dummy/e1_rxd[5]} {inst_dummy/e1_rxd[6]} {inst_dummy/e1_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe6]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe6]
+connect_debug_port u_ila_0/probe6 [get_nets [list {inst_dummy/e2_txd[0]} {inst_dummy/e2_txd[1]} {inst_dummy/e2_txd[2]} {inst_dummy/e2_txd[3]} {inst_dummy/e2_txd[4]} {inst_dummy/e2_txd[5]} {inst_dummy/e2_txd[6]} {inst_dummy/e2_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe7]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe7]
+connect_debug_port u_ila_0/probe7 [get_nets [list {inst_dummy/e4_rxd[0]} {inst_dummy/e4_rxd[1]} {inst_dummy/e4_rxd[2]} {inst_dummy/e4_rxd[3]} {inst_dummy/e4_rxd[4]} {inst_dummy/e4_rxd[5]} {inst_dummy/e4_rxd[6]} {inst_dummy/e4_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe8]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe8]
+connect_debug_port u_ila_0/probe8 [get_nets [list inst_dummy/e1_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe9]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe9]
+connect_debug_port u_ila_0/probe9 [get_nets [list inst_dummy/e1_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe10]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe10]
+connect_debug_port u_ila_0/probe10 [get_nets [list inst_dummy/e1_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe11]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe11]
+connect_debug_port u_ila_0/probe11 [get_nets [list inst_dummy/e1_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe12]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe12]
+connect_debug_port u_ila_0/probe12 [get_nets [list inst_dummy/e1_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe13]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe13]
+connect_debug_port u_ila_0/probe13 [get_nets [list inst_dummy/e1_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe14]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe14]
+connect_debug_port u_ila_0/probe14 [get_nets [list inst_dummy/e1_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe15]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe15]
+connect_debug_port u_ila_0/probe15 [get_nets [list inst_dummy/e1_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe16]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe16]
+connect_debug_port u_ila_0/probe16 [get_nets [list inst_dummy/e1_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe17]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe17]
+connect_debug_port u_ila_0/probe17 [get_nets [list inst_dummy/e1_txer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe18]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe18]
+connect_debug_port u_ila_0/probe18 [get_nets [list inst_dummy/e2_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe19]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe19]
+connect_debug_port u_ila_0/probe19 [get_nets [list inst_dummy/e2_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe20]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe20]
+connect_debug_port u_ila_0/probe20 [get_nets [list inst_dummy/e2_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe21]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe21]
+connect_debug_port u_ila_0/probe21 [get_nets [list inst_dummy/e2_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe22]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe22]
+connect_debug_port u_ila_0/probe22 [get_nets [list inst_dummy/e2_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe23]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe23]
+connect_debug_port u_ila_0/probe23 [get_nets [list inst_dummy/e2_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe24]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe24]
+connect_debug_port u_ila_0/probe24 [get_nets [list inst_dummy/e2_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe25]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe25]
+connect_debug_port u_ila_0/probe25 [get_nets [list inst_dummy/e2_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe26]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe26]
+connect_debug_port u_ila_0/probe26 [get_nets [list inst_dummy/e2_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe27]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe27]
+connect_debug_port u_ila_0/probe27 [get_nets [list inst_dummy/e2_txer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe28]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe28]
+connect_debug_port u_ila_0/probe28 [get_nets [list inst_dummy/e3_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe29]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe29]
+connect_debug_port u_ila_0/probe29 [get_nets [list inst_dummy/e3_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe30]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe30]
+connect_debug_port u_ila_0/probe30 [get_nets [list inst_dummy/e3_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe31]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe31]
+connect_debug_port u_ila_0/probe31 [get_nets [list inst_dummy/e3_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe32]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe32]
+connect_debug_port u_ila_0/probe32 [get_nets [list inst_dummy/e3_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe33]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe33]
+connect_debug_port u_ila_0/probe33 [get_nets [list inst_dummy/e3_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe34]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe34]
+connect_debug_port u_ila_0/probe34 [get_nets [list inst_dummy/e3_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe35]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe35]
+connect_debug_port u_ila_0/probe35 [get_nets [list inst_dummy/e3_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe36]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe36]
+connect_debug_port u_ila_0/probe36 [get_nets [list inst_dummy/e3_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe37]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe37]
+connect_debug_port u_ila_0/probe37 [get_nets [list inst_dummy/e3_txer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe38]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe38]
+connect_debug_port u_ila_0/probe38 [get_nets [list inst_dummy/e4_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe39]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe39]
+connect_debug_port u_ila_0/probe39 [get_nets [list inst_dummy/e4_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe40]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe40]
+connect_debug_port u_ila_0/probe40 [get_nets [list inst_dummy/e4_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe41]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe41]
+connect_debug_port u_ila_0/probe41 [get_nets [list inst_dummy/e4_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe42]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe42]
+connect_debug_port u_ila_0/probe42 [get_nets [list inst_dummy/e4_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe43]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe43]
+connect_debug_port u_ila_0/probe43 [get_nets [list inst_dummy/e4_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe44]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe44]
+connect_debug_port u_ila_0/probe44 [get_nets [list inst_dummy/e4_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe45]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe45]
+connect_debug_port u_ila_0/probe45 [get_nets [list inst_dummy/e4_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe46]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe46]
+connect_debug_port u_ila_0/probe46 [get_nets [list inst_dummy/e4_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe47]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe47]
+connect_debug_port u_ila_0/probe47 [get_nets [list inst_dummy/e4_txer ]]
+save_constraints
+close_design
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a200tfbg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2852 ; free virtual = 9437
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sys_clk'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports sys_clk]'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2863 ; free virtual = 9444
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2768 ; free virtual = 9371
+Wrote PlaceDB: Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.01 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2768 ; free virtual = 9371
+Wrote PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2768 ; free virtual = 9371
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Wrote RouteStorage: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2764 ; free virtual = 9369
+Wrote Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2764 ; free virtual = 9369
+Wrote Device Cache: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2763 ; free virtual = 9368
+Write Physdb Complete: Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.03 . Memory (MB): peak = 11117.070 ; gain = 0.000 ; free physical = 2763 ; free virtual = 9368
+[Sat Apr  4 16:07:07 2026] Launched impl_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/runme.log
+close_design
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2024.2
+  **** Build date : Oct 29 2024 at 10:16:47
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2024.2.0
+  ****** Build date   : Oct 30 2024-21:19:07
+    **** Build number : 2024.2.1730312347
+      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210512180081
+set_property PROGRAM.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.bit} [get_hw_devices xc7a200t_0]
+set_property PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+set_property FULL_PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+current_hw_device [get_hw_devices xc7a200t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a200t_0] 0]
+INFO: [Labtools 27-1434] Device xc7a200t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
+WARNING: [Labtools 27-3361] The debug hub core was not detected.
+Resolution: 
+1. Make sure the clock connected to the debug hub (dbg_hub) core is a free running clock and is active.
+2. Make sure the BSCAN_SWITCH_USER_MASK device property in Vivado Hardware Manager reflects the user scan chain setting in the design and refresh the device.  To determine the user scan chain setting in the design, open the implemented design and use 'get_property C_USER_SCAN_CHAIN [get_debug_cores dbg_hub]'.
+For more details on setting the scan chain property, consult the Vivado Debug and Programming User Guide (UG908).
+WARNING: [Labtools 27-3413] Dropping logic core with cellname:'u_ila_0' at location 'uuid_23E7D65A79BC59F7BC47406C1714DFAE' from probes file, since it cannot be found on the programmed device.
+set_property PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+set_property FULL_PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+set_property PROGRAM.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.bit} [get_hw_devices xc7a200t_0]
+program_hw_devices [get_hw_devices xc7a200t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 11182.406 ; gain = 0.000 ; free physical = 5255 ; free virtual = 10001
+refresh_hw_device [lindex [get_hw_devices xc7a200t_0] 0]
+INFO: [Labtools 27-2302] Device xc7a200t (JTAG device index = 0) is programmed with a design that has 1 ILA core(s).
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:16:48
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:16:48
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:19:35
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:19:35
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:19:36
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:19:36
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:19:38
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:19:38
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:21:35
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:21:35
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:21:45
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:21:45
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+save_wave_config {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wcfg}
+close_hw_manager
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a200tfbg484-2
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11248.805 ; gain = 0.000 ; free physical = 5195 ; free virtual = 9958
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+WARNING: [Vivado 12-584] No ports matched 'sys_clk'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+CRITICAL WARNING: [Vivado 12-4739] create_clock:No valid object(s) found for '-objects [get_ports sys_clk]'. [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc:12]
+Resolution: Check if the specified object(s) exists in the current design. If it does, ensure that the correct design hierarchy was specified for the object. If you are working with clocks, make sure create_clock was used to create the clock object before it is referenced.
+Finished Parsing XDC File [/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.srcs/constrs_1/new/top.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 11248.805 ; gain = 0.000 ; free physical = 5208 ; free virtual = 9958
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+delete_debug_core [get_debug_cores {u_ila_0 }]
+create_debug_core u_ila_0 ila
+set_property C_DATA_DEPTH 32768 [get_debug_cores u_ila_0]
+set_property C_TRIGIN_EN false [get_debug_cores u_ila_0]
+set_property C_TRIGOUT_EN false [get_debug_cores u_ila_0]
+set_property C_ADV_TRIGGER false [get_debug_cores u_ila_0]
+set_property C_INPUT_PIPE_STAGES 0 [get_debug_cores u_ila_0]
+set_property C_EN_STRG_QUAL false [get_debug_cores u_ila_0]
+set_property ALL_PROBE_SAME_MU true [get_debug_cores u_ila_0]
+set_property ALL_PROBE_SAME_MU_CNT 1 [get_debug_cores u_ila_0]
+startgroup 
+set_property C_EN_STRG_QUAL true [get_debug_cores u_ila_0 ]
+set_property C_ADV_TRIGGER true [get_debug_cores u_ila_0 ]
+set_property ALL_PROBE_SAME_MU true [get_debug_cores u_ila_0 ]
+set_property ALL_PROBE_SAME_MU_CNT 4 [get_debug_cores u_ila_0 ]
+endgroup
+connect_debug_port u_ila_0/clk [get_nets [list sys_clk ]]
+set_property port_width 8 [get_debug_ports u_ila_0/probe0]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe0]
+connect_debug_port u_ila_0/probe0 [get_nets [list {inst_dummy/e3_txd[0]} {inst_dummy/e3_txd[1]} {inst_dummy/e3_txd[2]} {inst_dummy/e3_txd[3]} {inst_dummy/e3_txd[4]} {inst_dummy/e3_txd[5]} {inst_dummy/e3_txd[6]} {inst_dummy/e3_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe1]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe1]
+connect_debug_port u_ila_0/probe1 [get_nets [list {inst_dummy/e1_txd[0]} {inst_dummy/e1_txd[1]} {inst_dummy/e1_txd[2]} {inst_dummy/e1_txd[3]} {inst_dummy/e1_txd[4]} {inst_dummy/e1_txd[5]} {inst_dummy/e1_txd[6]} {inst_dummy/e1_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe2]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe2]
+connect_debug_port u_ila_0/probe2 [get_nets [list {inst_dummy/e3_rxd[0]} {inst_dummy/e3_rxd[1]} {inst_dummy/e3_rxd[2]} {inst_dummy/e3_rxd[3]} {inst_dummy/e3_rxd[4]} {inst_dummy/e3_rxd[5]} {inst_dummy/e3_rxd[6]} {inst_dummy/e3_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe3]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe3]
+connect_debug_port u_ila_0/probe3 [get_nets [list {inst_dummy/e4_rxd[0]} {inst_dummy/e4_rxd[1]} {inst_dummy/e4_rxd[2]} {inst_dummy/e4_rxd[3]} {inst_dummy/e4_rxd[4]} {inst_dummy/e4_rxd[5]} {inst_dummy/e4_rxd[6]} {inst_dummy/e4_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe4]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe4]
+connect_debug_port u_ila_0/probe4 [get_nets [list {inst_dummy/e2_txd[0]} {inst_dummy/e2_txd[1]} {inst_dummy/e2_txd[2]} {inst_dummy/e2_txd[3]} {inst_dummy/e2_txd[4]} {inst_dummy/e2_txd[5]} {inst_dummy/e2_txd[6]} {inst_dummy/e2_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe5]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe5]
+connect_debug_port u_ila_0/probe5 [get_nets [list {inst_dummy/e4_txd[0]} {inst_dummy/e4_txd[1]} {inst_dummy/e4_txd[2]} {inst_dummy/e4_txd[3]} {inst_dummy/e4_txd[4]} {inst_dummy/e4_txd[5]} {inst_dummy/e4_txd[6]} {inst_dummy/e4_txd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe6]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe6]
+connect_debug_port u_ila_0/probe6 [get_nets [list {inst_dummy/e1_rxd[0]} {inst_dummy/e1_rxd[1]} {inst_dummy/e1_rxd[2]} {inst_dummy/e1_rxd[3]} {inst_dummy/e1_rxd[4]} {inst_dummy/e1_rxd[5]} {inst_dummy/e1_rxd[6]} {inst_dummy/e1_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe7]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe7]
+connect_debug_port u_ila_0/probe7 [get_nets [list {inst_dummy/e2_rxd[0]} {inst_dummy/e2_rxd[1]} {inst_dummy/e2_rxd[2]} {inst_dummy/e2_rxd[3]} {inst_dummy/e2_rxd[4]} {inst_dummy/e2_rxd[5]} {inst_dummy/e2_rxd[6]} {inst_dummy/e2_rxd[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe8]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe8]
+connect_debug_port u_ila_0/probe8 [get_nets [list inst_dummy/e1_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe9]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe9]
+connect_debug_port u_ila_0/probe9 [get_nets [list inst_dummy/e1_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe10]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe10]
+connect_debug_port u_ila_0/probe10 [get_nets [list inst_dummy/e1_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe11]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe11]
+connect_debug_port u_ila_0/probe11 [get_nets [list inst_dummy/e1_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe12]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe12]
+connect_debug_port u_ila_0/probe12 [get_nets [list inst_dummy/e1_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe13]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe13]
+connect_debug_port u_ila_0/probe13 [get_nets [list inst_dummy/e1_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe14]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe14]
+connect_debug_port u_ila_0/probe14 [get_nets [list inst_dummy/e1_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe15]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe15]
+connect_debug_port u_ila_0/probe15 [get_nets [list inst_dummy/e1_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe16]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe16]
+connect_debug_port u_ila_0/probe16 [get_nets [list inst_dummy/e1_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe17]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe17]
+connect_debug_port u_ila_0/probe17 [get_nets [list inst_dummy/e1_txer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe18]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe18]
+connect_debug_port u_ila_0/probe18 [get_nets [list inst_dummy/e2_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe19]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe19]
+connect_debug_port u_ila_0/probe19 [get_nets [list inst_dummy/e2_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe20]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe20]
+connect_debug_port u_ila_0/probe20 [get_nets [list inst_dummy/e2_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe21]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe21]
+connect_debug_port u_ila_0/probe21 [get_nets [list inst_dummy/e2_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe22]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe22]
+connect_debug_port u_ila_0/probe22 [get_nets [list inst_dummy/e2_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe23]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe23]
+connect_debug_port u_ila_0/probe23 [get_nets [list inst_dummy/e2_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe24]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe24]
+connect_debug_port u_ila_0/probe24 [get_nets [list inst_dummy/e2_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe25]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe25]
+connect_debug_port u_ila_0/probe25 [get_nets [list inst_dummy/e2_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe26]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe26]
+connect_debug_port u_ila_0/probe26 [get_nets [list inst_dummy/e2_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe27]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe27]
+connect_debug_port u_ila_0/probe27 [get_nets [list inst_dummy/e2_txer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe28]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe28]
+connect_debug_port u_ila_0/probe28 [get_nets [list inst_dummy/e3_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe29]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe29]
+connect_debug_port u_ila_0/probe29 [get_nets [list inst_dummy/e3_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe30]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe30]
+connect_debug_port u_ila_0/probe30 [get_nets [list inst_dummy/e3_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe31]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe31]
+connect_debug_port u_ila_0/probe31 [get_nets [list inst_dummy/e3_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe32]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe32]
+connect_debug_port u_ila_0/probe32 [get_nets [list inst_dummy/e3_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe33]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe33]
+connect_debug_port u_ila_0/probe33 [get_nets [list inst_dummy/e3_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe34]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe34]
+connect_debug_port u_ila_0/probe34 [get_nets [list inst_dummy/e3_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe35]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe35]
+connect_debug_port u_ila_0/probe35 [get_nets [list inst_dummy/e3_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe36]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe36]
+connect_debug_port u_ila_0/probe36 [get_nets [list inst_dummy/e3_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe37]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe37]
+connect_debug_port u_ila_0/probe37 [get_nets [list inst_dummy/e3_txer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe38]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe38]
+connect_debug_port u_ila_0/probe38 [get_nets [list inst_dummy/e4_gtxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe39]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe39]
+connect_debug_port u_ila_0/probe39 [get_nets [list inst_dummy/e4_mdc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe40]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe40]
+connect_debug_port u_ila_0/probe40 [get_nets [list inst_dummy/e4_mdio ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe41]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe41]
+connect_debug_port u_ila_0/probe41 [get_nets [list inst_dummy/e4_reset ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe42]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe42]
+connect_debug_port u_ila_0/probe42 [get_nets [list inst_dummy/e4_rxc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe43]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe43]
+connect_debug_port u_ila_0/probe43 [get_nets [list inst_dummy/e4_rxdv ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe44]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe44]
+connect_debug_port u_ila_0/probe44 [get_nets [list inst_dummy/e4_rxer ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe45]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe45]
+connect_debug_port u_ila_0/probe45 [get_nets [list inst_dummy/e4_txc ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe46]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe46]
+connect_debug_port u_ila_0/probe46 [get_nets [list inst_dummy/e4_txen ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe47]
+set_property PROBE_TYPE DATA_AND_TRIGGER [get_debug_ports u_ila_0/probe47]
+connect_debug_port u_ila_0/probe47 [get_nets [list inst_dummy/e4_txer ]]
+save_constraints
+close_design
+reset_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+[Sat Apr  4 16:23:20 2026] Launched impl_1...
+Run output will be captured here: /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/runme.log
+open_hw_manager
+connect_hw_server -allow_non_jtag
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-2222] Launching hw_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+****** Xilinx hw_server v2024.2
+  **** Build date : Oct 29 2024 at 10:16:47
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+
+
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:0
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2024.2.0
+  ****** Build date   : Oct 30 2024-21:19:07
+    **** Build number : 2024.2.1730312347
+      ** Copyright 2017-2022 Xilinx, Inc. All Rights Reserved.
+      ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+
+
+open_hw_target
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210512180081
+set_property PROGRAM.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.bit} [get_hw_devices xc7a200t_0]
+set_property PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+set_property FULL_PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+current_hw_device [get_hw_devices xc7a200t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a200t_0] 0]
+INFO: [Labtools 27-2302] Device xc7a200t (JTAG device index = 0) is programmed with a design that has 1 ILA core(s).
+display_hw_ila_data [ get_hw_ila_data hw_ila_data_1 -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+set_property PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+set_property FULL_PROBES.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.ltx} [get_hw_devices xc7a200t_0]
+set_property PROGRAM.FILE {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.runs/impl_1/top.bit} [get_hw_devices xc7a200t_0]
+program_hw_devices [get_hw_devices xc7a200t_0]
+INFO: [Labtools 27-3164] End of startup status: HIGH
+program_hw_devices: Time (s): cpu = 00:00:09 ; elapsed = 00:00:08 . Memory (MB): peak = 11303.672 ; gain = 0.000 ; free physical = 5046 ; free virtual = 9866
+refresh_hw_device [lindex [get_hw_devices xc7a200t_0] 0]
+INFO: [Labtools 27-2302] Device xc7a200t (JTAG device index = 0) is programmed with a design that has 1 ILA core(s).
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:09
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:09
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:15
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:15
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:36
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:36
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:38
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:38
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:42
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:42
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:44
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:44
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:48
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:48
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:51
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:51
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:32:58
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:32:58
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:33:14
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:33:14
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:33:25
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:33:25
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:33:28
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:33:28
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:33:31
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:33:31
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:33:40
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:33:40
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:33:43
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:33:43
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:33:59
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:33:59
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:34:01
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:34:01
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:34:10
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:34:10
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:34:40
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:34:40
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:35:01
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:35:01
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:35:03
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:35:03
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:35:25
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:35:25
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:35:27
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:35:27
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:35:41
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:35:41
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:35:43
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:35:43
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:36:02
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:36:02
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+set_property TRIGGER_COMPARE_VALUE neq8'hXX [get_hw_probes inst_dummy/e1_rxd -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+set_property TRIGGER_COMPARE_VALUE neq8'h00 [get_hw_probes inst_dummy/e1_rxd -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:36:40
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:36:40
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+set_property TRIGGER_COMPARE_VALUE neq8'h01 [get_hw_probes inst_dummy/e1_rxd -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:36:51
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:36:52
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+set_property TRIGGER_COMPARE_VALUE eq8'hXX [get_hw_probes inst_dummy/e1_rxd -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+set_property TRIGGER_COMPARE_VALUE eq1'b1 [get_hw_probes inst_dummy/e1_rxdv -of_objects [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+run_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Apr-04 16:38:55
+wait_on_hw_ila [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]
+display_hw_ila_data [upload_hw_ila_data [get_hw_ilas -of_objects [get_hw_devices xc7a200t_0] -filter {CELL_NAME=~"u_ila_0"}]]
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Apr-04 16:38:56
+INFO: [Labtools 27-3304] ILA Waveform data saved to file /home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/backup/hw_ila_data_1.ila. Use Tcl command 'read_hw_ila_data' or Vivado File->Import->Import ILA Data menu item to import the previously saved data.
+write_hw_ila_data -csv_file {/home/user/projects/ax7201/ax7201-ethernet-loopback/ila-arp-packet-capture.csv} hw_ila_data_1
+/home/user/projects/ax7201/ax7201-ethernet-loopback/ila-arp-packet-capture.csv
+save_wave_config {/home/user/projects/ax7201/ax7201-ethernet-loopback/ax7201-ethernet-loopback.hw/hw_1/wave/hw_ila_data_1/hw_ila_data_1.wcfg}
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Apr  4 16:40:48 2026...
